@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please cite the software version used in your analysis.
+title: Exact Pareto Frontier Auditing under Ordinal Coarsening
+version: 1.0.0
+type: software
+authors:
+  - family-names: Clim
+    given-names: Antonio
+    orcid: https://orcid.org/0000-0003-4745-0431
+    affiliation: Bucharest University of Economic Studies
+abstract: Exact minimum entry and exit certificates, budget envelopes and joint feasibility under adjacent ordinal category coarsening.
+license: MIT
+keywords:
+  - Pareto dominance
+  - skyline queries
+  - ordinal coarsening
+  - Horn closure

@@ -1,0 +1,10 @@
+Copyright (c) 2026 Antonio Clim.
+
+The original documentation, aggregate results and figures in this distribution
+are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The software and tests are licensed under MIT (see LICENSE). The licence for
+original documentation and aggregate materials is subject to third-party rights.
+Third-party source records and dependencies are not redistributed or relicensed.
+See data/ATTRIBUTION.md for source provenance and applicable rights.

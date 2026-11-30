@@ -1,0 +1,319 @@
+{
+  "status": "PASS",
+  "panels": [
+    {
+      "case": "wine_5",
+      "rows": 178,
+      "domains": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 6,
+          "possible": 6,
+          "minimum": 6,
+          "maximum": 6
+        },
+        {
+          "budget": 1,
+          "maps": 21,
+          "necessary": 3,
+          "possible": 13,
+          "minimum": 5,
+          "maximum": 10
+        },
+        {
+          "budget": 2,
+          "maps": 211,
+          "necessary": 0,
+          "possible": 26,
+          "minimum": 1,
+          "maximum": 12
+        },
+        {
+          "budget": 3,
+          "maps": 1351,
+          "necessary": 0,
+          "possible": 36,
+          "minimum": 1,
+          "maximum": 13
+        }
+      ]
+    },
+    {
+      "case": "wine_10",
+      "rows": 178,
+      "domains": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 21,
+          "possible": 21,
+          "minimum": 21,
+          "maximum": 21
+        },
+        {
+          "budget": 1,
+          "maps": 46,
+          "necessary": 5,
+          "possible": 22,
+          "minimum": 16,
+          "maximum": 22
+        },
+        {
+          "budget": 2,
+          "maps": 1036,
+          "necessary": 4,
+          "possible": 24,
+          "minimum": 11,
+          "maximum": 22
+        },
+        {
+          "budget": 3,
+          "maps": 15226,
+          "necessary": 1,
+          "possible": 29,
+          "minimum": 9,
+          "maximum": 23
+        }
+      ]
+    },
+    {
+      "case": "stackloss_5",
+      "rows": 21,
+      "domains": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 5,
+          "possible": 5,
+          "minimum": 5,
+          "maximum": 5
+        },
+        {
+          "budget": 1,
+          "maps": 16,
+          "necessary": 4,
+          "possible": 5,
+          "minimum": 4,
+          "maximum": 5
+        },
+        {
+          "budget": 2,
+          "maps": 121,
+          "necessary": 0,
+          "possible": 6,
+          "minimum": 3,
+          "maximum": 5
+        },
+        {
+          "budget": 3,
+          "maps": 575,
+          "necessary": 0,
+          "possible": 8,
+          "minimum": 2,
+          "maximum": 6
+        }
+      ]
+    },
+    {
+      "case": "stackloss_10",
+      "rows": 21,
+      "domains": [
+        9,
+        5,
+        8,
+        8
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 8,
+          "possible": 8,
+          "minimum": 8,
+          "maximum": 8
+        },
+        {
+          "budget": 1,
+          "maps": 27,
+          "necessary": 4,
+          "possible": 9,
+          "minimum": 6,
+          "maximum": 8
+        },
+        {
+          "budget": 2,
+          "maps": 352,
+          "necessary": 2,
+          "possible": 9,
+          "minimum": 5,
+          "maximum": 8
+        },
+        {
+          "budget": 3,
+          "maps": 2952,
+          "necessary": 0,
+          "possible": 9,
+          "minimum": 4,
+          "maximum": 9
+        }
+      ]
+    },
+    {
+      "case": "diamonds_native",
+      "rows": 53940,
+      "domains": [
+        5,
+        7,
+        8
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 28,
+          "possible": 28,
+          "minimum": 28,
+          "maximum": 28
+        },
+        {
+          "budget": 1,
+          "maps": 18,
+          "necessary": 28,
+          "possible": 261,
+          "minimum": 28,
+          "maximum": 172
+        },
+        {
+          "budget": 2,
+          "maps": 154,
+          "necessary": 28,
+          "possible": 1238,
+          "minimum": 28,
+          "maximum": 586
+        },
+        {
+          "budget": 3,
+          "maps": 834,
+          "necessary": 28,
+          "possible": 3361,
+          "minimum": 28,
+          "maximum": 1377
+        }
+      ]
+    },
+    {
+      "case": "diamonds_5",
+      "rows": 53940,
+      "domains": [
+        5,
+        7,
+        8,
+        5,
+        5
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 156,
+          "possible": 156,
+          "minimum": 156,
+          "maximum": 156
+        },
+        {
+          "budget": 1,
+          "maps": 26,
+          "necessary": 0,
+          "possible": 665,
+          "minimum": 96,
+          "maximum": 298
+        },
+        {
+          "budget": 2,
+          "maps": 326,
+          "necessary": 0,
+          "possible": 1565,
+          "minimum": 62,
+          "maximum": 426
+        },
+        {
+          "budget": 3,
+          "maps": 2626,
+          "necessary": 0,
+          "possible": 3451,
+          "minimum": 36,
+          "maximum": 730
+        }
+      ]
+    },
+    {
+      "case": "diamonds_10",
+      "rows": 53940,
+      "domains": [
+        5,
+        7,
+        8,
+        10,
+        10
+      ],
+      "budgets": [
+        {
+          "budget": 0,
+          "maps": 1,
+          "necessary": 494,
+          "possible": 494,
+          "minimum": 494,
+          "maximum": 494
+        },
+        {
+          "budget": 1,
+          "maps": 36,
+          "necessary": 7,
+          "possible": 1257,
+          "minimum": 367,
+          "maximum": 562
+        },
+        {
+          "budget": 2,
+          "maps": 631,
+          "necessary": 0,
+          "possible": 2560,
+          "minimum": 298,
+          "maximum": 622
+        },
+        {
+          "budget": 3,
+          "maps": 7176,
+          "necessary": 0,
+          "possible": 4905,
+          "minimum": 245,
+          "maximum": 772
+        }
+      ]
+    }
+  ],
+  "maps": 30740,
+  "exact_membership_comparisons": 1297744,
+  "method": "dense suffix counts over all profiles with exact row multiplicities; no maximal-challenger pruning"
+}

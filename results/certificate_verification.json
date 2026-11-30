@@ -1,0 +1,51 @@
+[
+  {
+    "case": "wine_5",
+    "distinct_profiles": 161,
+    "finite_exit_witnesses": 161,
+    "finite_entry_witnesses": 80,
+    "infinite_costs": 81
+  },
+  {
+    "case": "wine_10",
+    "distinct_profiles": 177,
+    "finite_exit_witnesses": 177,
+    "finite_entry_witnesses": 132,
+    "infinite_costs": 45
+  },
+  {
+    "case": "stackloss_5",
+    "distinct_profiles": 18,
+    "finite_exit_witnesses": 18,
+    "finite_entry_witnesses": 16,
+    "infinite_costs": 2
+  },
+  {
+    "case": "stackloss_10",
+    "distinct_profiles": 20,
+    "finite_exit_witnesses": 20,
+    "finite_entry_witnesses": 20,
+    "infinite_costs": 0
+  },
+  {
+    "case": "diamonds_native",
+    "distinct_profiles": 276,
+    "finite_exit_witnesses": 275,
+    "finite_entry_witnesses": 168,
+    "infinite_costs": 109
+  },
+  {
+    "case": "diamonds_5",
+    "distinct_profiles": 2225,
+    "finite_exit_witnesses": 2225,
+    "finite_entry_witnesses": 1723,
+    "infinite_costs": 502
+  },
+  {
+    "case": "diamonds_10",
+    "distinct_profiles": 4762,
+    "finite_exit_witnesses": 4762,
+    "finite_entry_witnesses": 4040,
+    "infinite_costs": 722
+  }
+]

@@ -1,0 +1,97 @@
+case,n,m,K,u,f,frontier_rows,M,total_weight,status,infinite_exit_rows,infinite_entry_rows
+wine_5_min3,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,20,PASS,0,121
+wine_5_min5,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,20,PASS,6,172
+wine_5_protected_mid,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,20,PASS,0,138
+wine_5_weight_mid3,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,30,PASS,0,88
+wine_5_weight_axis,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,80,PASS,0,88
+wine_5_observed_compression,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,20,PASS,0,88
+wine_10_min3,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,45,PASS,0,78
+wine_10_min5,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,45,PASS,0,100
+wine_10_protected_mid,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,45,PASS,0,140
+wine_10_weight_mid3,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,55,PASS,0,45
+wine_10_weight_axis,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,180,PASS,0,45
+wine_10_observed_compression,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,45,PASS,0,45
+stackloss_5_min3,21,4,"[5, 4, 5, 5]",18,5,5,15,15,PASS,1,9
+stackloss_5_min5,21,4,"[5, 4, 5, 5]",18,5,5,15,15,PASS,5,16
+stackloss_5_protected_mid,21,4,"[5, 4, 5, 5]",18,5,5,15,15,PASS,1,16
+stackloss_5_weight_mid3,21,4,"[5, 4, 5, 5]",18,5,5,15,23,PASS,0,2
+stackloss_5_weight_axis,21,4,"[5, 4, 5, 5]",18,5,5,15,53,PASS,0,2
+stackloss_5_observed_compression,21,4,"[5, 4, 5, 5]",18,5,5,15,15,PASS,0,2
+stackloss_10_min3,21,4,"[9, 5, 8, 8]",20,8,8,26,26,PASS,0,1
+stackloss_10_min5,21,4,"[9, 5, 8, 8]",20,8,8,26,26,PASS,2,12
+stackloss_10_protected_mid,21,4,"[9, 5, 8, 8]",20,8,8,26,26,PASS,1,12
+stackloss_10_weight_mid3,21,4,"[9, 5, 8, 8]",20,8,8,26,34,PASS,0,0
+stackloss_10_weight_axis,21,4,"[9, 5, 8, 8]",20,8,8,26,91,PASS,0,0
+stackloss_10_observed_compression,21,4,"[9, 5, 8, 8]",20,8,8,26,26,PASS,0,0
+diamonds_native_min3,53940,3,"[5, 7, 8]",276,1,28,17,17,PASS,28,20448
+diamonds_native_min5,53940,3,"[5, 7, 8]",276,1,28,17,17,PASS,28,49775
+diamonds_native_protected_mid,53940,3,"[5, 7, 8]",276,1,28,17,17,PASS,28,41516
+diamonds_native_weight_mid3,53940,3,"[5, 7, 8]",276,1,28,17,23,PASS,28,4803
+diamonds_native_weight_axis,53940,3,"[5, 7, 8]",276,1,28,17,54,PASS,28,4803
+diamonds_native_observed_compression,53940,3,"[5, 7, 8]",276,1,28,17,17,PASS,28,4803
+diamonds_5_min3,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,25,PASS,0,16352
+diamonds_5_min5,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,25,PASS,5,51548
+diamonds_5_protected_mid,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,25,PASS,0,43330
+diamonds_5_weight_mid3,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,35,PASS,0,3998
+diamonds_5_weight_axis,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,98,PASS,0,3998
+diamonds_5_observed_compression,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,25,PASS,0,3998
+diamonds_10_min3,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,35,PASS,0,12561
+diamonds_10_min5,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,35,PASS,0,43591
+diamonds_10_protected_mid,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,35,PASS,1,38609
+diamonds_10_weight_mid3,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,45,PASS,0,3109
+diamonds_10_weight_axis,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,153,PASS,0,3109
+diamonds_10_observed_compression,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,35,PASS,0,3109
+syn_2_3_300_independent_0_min3,300,2,"[3, 3]",9,1,36,4,4,PASS,36,264
+syn_2_3_300_independent_0_min5,300,2,"[3, 3]",9,1,36,4,4,PASS,36,264
+syn_2_3_300_independent_0_protected_mid,300,2,"[3, 3]",9,1,36,4,4,PASS,36,168
+syn_2_3_300_independent_0_weight_mid3,300,2,"[3, 3]",9,1,36,4,8,PASS,36,168
+syn_2_3_300_independent_0_weight_axis,300,2,"[3, 3]",9,1,36,4,10,PASS,36,168
+syn_2_3_300_independent_0_observed_compression,300,2,"[3, 3]",9,1,36,4,4,PASS,36,168
+syn_2_5_300_independent_0_min3,300,2,"[5, 5]",25,1,16,8,8,PASS,16,190
+syn_2_5_300_independent_0_min5,300,2,"[5, 5]",25,1,16,8,8,PASS,16,284
+syn_2_5_300_independent_0_protected_mid,300,2,"[5, 5]",25,1,16,8,8,PASS,16,190
+syn_2_5_300_independent_0_weight_mid3,300,2,"[5, 5]",25,1,16,8,12,PASS,16,111
+syn_2_5_300_independent_0_weight_axis,300,2,"[5, 5]",25,1,16,8,20,PASS,16,111
+syn_2_5_300_independent_0_observed_compression,300,2,"[5, 5]",25,1,16,8,8,PASS,16,111
+syn_2_10_300_independent_0_min3,300,2,"[10, 10]",96,1,1,18,18,PASS,1,113
+syn_2_10_300_independent_0_min5,300,2,"[10, 10]",96,1,1,18,18,PASS,1,211
+syn_2_10_300_independent_0_protected_mid,300,2,"[10, 10]",96,1,1,18,18,PASS,1,241
+syn_2_10_300_independent_0_weight_mid3,300,2,"[10, 10]",96,1,1,18,22,PASS,1,51
+syn_2_10_300_independent_0_weight_axis,300,2,"[10, 10]",96,1,1,18,45,PASS,1,51
+syn_2_10_300_independent_0_observed_compression,300,2,"[10, 10]",96,1,1,18,18,PASS,1,51
+syn_5_3_300_independent_0_min3,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,10,PASS,14,286
+syn_5_3_300_independent_0_min5,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,10,PASS,14,286
+syn_5_3_300_independent_0_protected_mid,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,10,PASS,0,260
+syn_5_3_300_independent_0_weight_mid3,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,20,PASS,0,230
+syn_5_3_300_independent_0_weight_axis,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,40,PASS,0,230
+syn_5_3_300_independent_0_observed_compression,300,5,"[3, 3, 3, 3, 3]",176,9,14,10,10,PASS,0,230
+syn_5_5_300_independent_0_min3,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,20,PASS,0,248
+syn_5_5_300_independent_0_min5,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,20,PASS,17,283
+syn_5_5_300_independent_0_protected_mid,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,20,PASS,0,257
+syn_5_5_300_independent_0_weight_mid3,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,30,PASS,0,169
+syn_5_5_300_independent_0_weight_axis,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,80,PASS,0,169
+syn_5_5_300_independent_0_observed_compression,300,5,"[5, 5, 5, 5, 5]",286,16,17,20,20,PASS,0,169
+syn_5_10_300_independent_0_min3,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,45,PASS,0,113
+syn_5_10_300_independent_0_min5,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,45,PASS,0,185
+syn_5_10_300_independent_0_protected_mid,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,45,PASS,0,231
+syn_5_10_300_independent_0_weight_mid3,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,55,PASS,0,55
+syn_5_10_300_independent_0_weight_axis,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,180,PASS,0,55
+syn_5_10_300_independent_0_observed_compression,300,5,"[10, 10, 10, 10, 10]",300,59,59,45,45,PASS,0,55
+syn_10_3_300_independent_0_min3,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,20,PASS,48,252
+syn_10_3_300_independent_0_min5,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,20,PASS,48,252
+syn_10_3_300_independent_0_protected_mid,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,20,PASS,0,246
+syn_10_3_300_independent_0_weight_mid3,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,40,PASS,0,233
+syn_10_3_300_independent_0_weight_axis,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,130,PASS,0,233
+syn_10_3_300_independent_0_observed_compression,300,10,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]",300,48,48,20,20,PASS,0,233
+syn_10_5_300_independent_0_min3,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,40,PASS,0,141
+syn_10_5_300_independent_0_min5,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,40,PASS,142,158
+syn_10_5_300_independent_0_protected_mid,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,40,PASS,1,158
+syn_10_5_300_independent_0_weight_mid3,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,60,PASS,0,103
+syn_10_5_300_independent_0_weight_axis,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,260,PASS,0,103
+syn_10_5_300_independent_0_observed_compression,300,10,"[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",300,142,142,40,40,PASS,0,103
+syn_10_10_300_independent_0_min3,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,90,PASS,0,44
+syn_10_10_300_independent_0_min5,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,90,PASS,0,70
+syn_10_10_300_independent_0_protected_mid,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,90,PASS,10,86
+syn_10_10_300_independent_0_weight_mid3,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,110,PASS,0,23
+syn_10_10_300_independent_0_weight_axis,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,585,PASS,0,23
+syn_10_10_300_independent_0_observed_compression,300,10,"[10, 10, 10, 10, 10, 10, 10, 10, 10, 10]",300,214,214,90,90,PASS,0,23

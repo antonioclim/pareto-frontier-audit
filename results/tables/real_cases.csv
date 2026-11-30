@@ -1,0 +1,8 @@
+case,n,m,K,u,f,frontier_rows,M,total_weight,status,infinite_exit_rows,infinite_entry_rows
+wine_5,178,5,"[5, 5, 5, 5, 5]",161,6,6,20,20,PASS,0,88
+wine_10,178,5,"[10, 10, 10, 10, 10]",177,21,21,45,45,PASS,0,45
+stackloss_5,21,4,"[5, 4, 5, 5]",18,5,5,15,15,PASS,0,2
+stackloss_10,21,4,"[9, 5, 8, 8]",20,8,8,26,26,PASS,0,0
+diamonds_native,53940,3,"[5, 7, 8]",276,1,28,17,17,PASS,28,4803
+diamonds_5,53940,5,"[5, 7, 8, 5, 5]",2225,50,156,25,25,PASS,0,3998
+diamonds_10,53940,5,"[5, 7, 8, 10, 10]",4762,193,494,35,35,PASS,0,3109

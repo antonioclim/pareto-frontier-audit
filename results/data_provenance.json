@@ -1,0 +1,435 @@
+{
+  "sources": {
+    "wine": {
+      "n": 178,
+      "package": "scikit-learn",
+      "version": "1.8.0",
+      "doi": "10.24432/C5PC7J",
+      "selected_csv_sha256": "5e57ef92658dd2f77cb1cdc6f43052b224c055843cc4b5bfe7ad0c4e841f2d91",
+      "source_status": "bundled loader; no byte comparison to UCI original"
+    },
+    "stackloss": {
+      "n": 21,
+      "package": "statsmodels",
+      "version": "0.14.6",
+      "url": "https://www.statsmodels.org/stable/datasets/generated/stackloss.html",
+      "selected_csv_sha256": "522b052b94db4e124d17bb2f681eb66b15447d47818987c0c70195ff5973be2e",
+      "source_status": "bundled loader; source documentation declares public domain"
+    },
+    "diamonds": {
+      "n": 53940,
+      "package": "plotnine",
+      "version": "0.15.3",
+      "url": "https://ggplot2.tidyverse.org/reference/diamonds.html",
+      "raw_csv_sha256": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4",
+      "selected_csv_sha256": "c36c1f702037ab2f1c09d2705302b3843343d2d32464430835417a8e1955978e",
+      "source_status": "bundled CSV; no raw or row-level derived redistribution; no asserted data-specific licence"
+    }
+  },
+  "panels": {
+    "wine_5": {
+      "source": "wine",
+      "representation": "empirical quantile ranks, requested 5",
+      "n": 178,
+      "K": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "columns": [
+        "alcohol",
+        "malic_acid",
+        "magnesium",
+        "total_phenols",
+        "color_intensity"
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "thresholds_on_oriented_values": [
+        [
+          12.25,
+          12.77,
+          13.28,
+          13.76
+        ],
+        [
+          1.51,
+          1.73,
+          2.13,
+          3.43
+        ],
+        [
+          88.0,
+          95.0,
+          101.0,
+          111.0
+        ],
+        [
+          1.65,
+          2.05,
+          2.53,
+          2.86
+        ],
+        [
+          2.9,
+          4.1,
+          5.28,
+          7.05
+        ]
+      ],
+      "ordinal_matrix_sha256": "ab909b3a28524781559cb15fd65752bde4c105aef2bb2db1234faf7323bb2350"
+    },
+    "wine_10": {
+      "source": "wine",
+      "representation": "empirical quantile ranks, requested 10",
+      "n": 178,
+      "K": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "columns": [
+        "alcohol",
+        "malic_acid",
+        "magnesium",
+        "total_phenols",
+        "color_intensity"
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "thresholds_on_oriented_values": [
+        [
+          11.87,
+          12.25,
+          12.42,
+          12.77,
+          13.05,
+          13.28,
+          13.52,
+          13.76,
+          14.1
+        ],
+        [
+          1.24,
+          1.51,
+          1.65,
+          1.73,
+          1.86,
+          2.13,
+          2.68,
+          3.43,
+          3.99
+        ],
+        [
+          85.0,
+          88.0,
+          90.0,
+          95.0,
+          98.0,
+          101.0,
+          105.0,
+          111.0,
+          118.0
+        ],
+        [
+          1.45,
+          1.65,
+          1.88,
+          2.05,
+          2.35,
+          2.53,
+          2.7,
+          2.86,
+          3.1
+        ],
+        [
+          2.5,
+          2.9,
+          3.4,
+          4.1,
+          4.68,
+          5.28,
+          5.75,
+          7.05,
+          8.6
+        ]
+      ],
+      "ordinal_matrix_sha256": "5e37e1a9405e347cb7aabb2bb204ae41d2f9447a8d06ee660032f6e0991aaa34"
+    },
+    "stackloss_5": {
+      "source": "stackloss",
+      "representation": "empirical quantile ranks, requested 5",
+      "n": 21,
+      "K": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "columns": [
+        "STACKLOSS",
+        "AIRFLOW",
+        "WATERTEMP",
+        "ACIDCONC"
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "thresholds_on_oriented_values": [
+        [
+          -20.0,
+          -15.0,
+          -14.0,
+          -9.0
+        ],
+        [
+          50.0,
+          58.0,
+          62.0
+        ],
+        [
+          -24.0,
+          -22.0,
+          -19.0,
+          -18.0
+        ],
+        [
+          82.0,
+          87.0,
+          88.0,
+          90.0
+        ]
+      ],
+      "ordinal_matrix_sha256": "796d54c4b494b72a50aab534b5d6e594248374d68d78d3ce9a7aecc479c7df94"
+    },
+    "stackloss_10": {
+      "source": "stackloss",
+      "representation": "empirical quantile ranks, requested 10",
+      "n": 21,
+      "K": [
+        9,
+        5,
+        8,
+        8
+      ],
+      "columns": [
+        "STACKLOSS",
+        "AIRFLOW",
+        "WATERTEMP",
+        "ACIDCONC"
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "thresholds_on_oriented_values": [
+        [
+          -37.0,
+          -20.0,
+          -18.0,
+          -15.0,
+          -14.0,
+          -12.0,
+          -9.0,
+          -8.0
+        ],
+        [
+          50.0,
+          58.0,
+          62.0,
+          75.0
+        ],
+        [
+          -25.0,
+          -24.0,
+          -23.0,
+          -22.0,
+          -20.0,
+          -19.0,
+          -18.0
+        ],
+        [
+          80.0,
+          82.0,
+          86.0,
+          87.0,
+          88.0,
+          89.0,
+          90.0
+        ]
+      ],
+      "ordinal_matrix_sha256": "d8f7d903eb372d74ee1033a4d33d42ea566506e7f1b92a649ccd9076a48bb79b"
+    },
+    "diamonds_native": {
+      "source": "diamonds",
+      "representation": "native grades only",
+      "n": 53940,
+      "K": [
+        5,
+        7,
+        8
+      ],
+      "columns": [
+        "cut",
+        "color",
+        "clarity"
+      ],
+      "directions": [
+        1,
+        1,
+        1
+      ],
+      "thresholds_on_oriented_values": [
+        null,
+        null,
+        null
+      ],
+      "ordinal_matrix_sha256": "b22cf511354a7ed4959ccd3b19fb5cf18c1cd42fe4fec64dc8800787cd9e43da"
+    },
+    "diamonds_5": {
+      "source": "diamonds",
+      "representation": "native grades + empirical quantile ranks, requested 5",
+      "n": 53940,
+      "K": [
+        5,
+        7,
+        8,
+        5,
+        5
+      ],
+      "columns": [
+        "cut",
+        "color",
+        "clarity",
+        "carat",
+        "price"
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "thresholds_on_oriented_values": [
+        null,
+        null,
+        null,
+        [
+          0.35,
+          0.53,
+          0.9,
+          1.13
+        ],
+        [
+          -6302.0,
+          -3465.0,
+          -1698.0,
+          -837.0
+        ]
+      ],
+      "ordinal_matrix_sha256": "e7cbb0fccae828a53e5fbe04d886541d11096a8d1065b227f083a5548ab5ee13"
+    },
+    "diamonds_10": {
+      "source": "diamonds",
+      "representation": "native grades + empirical quantile ranks, requested 10",
+      "n": 53940,
+      "K": [
+        5,
+        7,
+        8,
+        10,
+        10
+      ],
+      "columns": [
+        "cut",
+        "color",
+        "clarity",
+        "carat",
+        "price"
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "thresholds_on_oriented_values": [
+        null,
+        null,
+        null,
+        [
+          0.31,
+          0.35,
+          0.42,
+          0.53,
+          0.7,
+          0.9,
+          1.01,
+          1.13,
+          1.51
+        ],
+        [
+          -9821.0,
+          -6302.0,
+          -4662.0,
+          -3465.0,
+          -2401.0,
+          -1698.0,
+          -1087.0,
+          -837.0,
+          -646.0
+        ]
+      ],
+      "ordinal_matrix_sha256": "e9517757280f19780c899d82d519b4ccf6d4d05673b8980414f79fc939ca29c1"
+    }
+  },
+  "native_grade_orders": {
+    "cut": [
+      "Fair",
+      "Good",
+      "Very Good",
+      "Premium",
+      "Ideal"
+    ],
+    "color": [
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D"
+    ],
+    "clarity": [
+      "I1",
+      "SI2",
+      "SI1",
+      "VS2",
+      "VS1",
+      "VVS2",
+      "VVS1",
+      "IF"
+    ]
+  }
+}

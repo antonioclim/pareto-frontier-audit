@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "cases": 1766,
+  "labels": [
+    "partition_dataset",
+    "distinct_target",
+    "budget",
+    "joint_target",
+    "finite_witness"
+  ],
+  "counts": [
+    10048,
+    7592,
+    5716,
+    74743,
+    4165
+  ],
+  "by_design": {
+    "(2, 2, 2)": {
+      "cases": 255,
+      "counts": [
+        255,
+        1024,
+        255,
+        4608,
+        369
+      ]
+    },
+    "(3, 3)": {
+      "cases": 511,
+      "counts": [
+        4599,
+        2304,
+        1533,
+        12288,
+        1676
+      ]
+    },
+    "random": {
+      "cases": 1000,
+      "counts": [
+        5194,
+        4264,
+        3928,
+        57847,
+        2120
+      ]
+    }
+  },
+  "invalid_inputs_rejected": 7,
+  "invalid_models_rejected": 8,
+  "compiled_direct_agreement_cases": 1766
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "case": "wine_5",
+    "budget": 3,
+    "targets_distinct": 27,
+    "targets_rows": 36,
+    "least_closure_cut_count": 16,
+    "least_closure_cost": 16,
+    "admissible": false,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": [
+      2,
+      3
+    ]
+  },
+  {
+    "case": "wine_10",
+    "budget": 3,
+    "targets_distinct": 29,
+    "targets_rows": 29,
+    "least_closure_cut_count": 41,
+    "least_closure_cost": 41,
+    "admissible": false,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": [
+      0,
+      3
+    ]
+  },
+  {
+    "case": "stackloss_5",
+    "budget": 3,
+    "targets_distinct": 8,
+    "targets_rows": 8,
+    "least_closure_cut_count": 8,
+    "least_closure_cost": 8,
+    "admissible": true,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": []
+  },
+  {
+    "case": "stackloss_10",
+    "budget": 3,
+    "targets_distinct": 9,
+    "targets_rows": 9,
+    "least_closure_cut_count": 3,
+    "least_closure_cost": 3,
+    "admissible": true,
+    "jointly_possible_at_budget": true,
+    "protected_violations": [],
+    "axis_cap_violations": []
+  },
+  {
+    "case": "diamonds_native",
+    "budget": 3,
+    "targets_distinct": 20,
+    "targets_rows": 3361,
+    "least_closure_cut_count": 9,
+    "least_closure_cost": 9,
+    "admissible": true,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": []
+  },
+  {
+    "case": "diamonds_5",
+    "budget": 3,
+    "targets_distinct": 288,
+    "targets_rows": 3451,
+    "least_closure_cut_count": 25,
+    "least_closure_cost": 25,
+    "admissible": false,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "case": "diamonds_10",
+    "budget": 3,
+    "targets_distinct": 806,
+    "targets_rows": 4905,
+    "least_closure_cut_count": 35,
+    "least_closure_cost": 35,
+    "admissible": false,
+    "jointly_possible_at_budget": false,
+    "protected_violations": [],
+    "axis_cap_violations": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+]

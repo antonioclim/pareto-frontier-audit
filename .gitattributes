@@ -1,0 +1,2 @@
+# Preserve the byte-level distribution and replay checksums on checkout.
+* -text
